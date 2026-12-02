@@ -189,6 +189,72 @@
       "targets": [],
       "value": ""
     }]
+  }, {
+    "id": "2bb17e40-4e41-4ba2-9078-5e66654c1bf6",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "b6a7efa5-28a2-45f8-9941-fbd3103c0fb3",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9208fc8e-9d2d-482d-83c1-6f469a042329",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "844x733",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8ac23ef9-ef2c-42a5-91d3-b206ffe3ab46",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b5f4a1f-5d55-4b76-bd23-34b527ed0824",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "783cd69e-247e-4f4e-a11c-05f8e1cad0f7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "653d85b3-a32e-4e09-93dc-b2ebd16bf4f2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.copy-text > span",
+      "targets": [
+        ["css=.copy-text > span", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'https://papergames.io/en/r/mkrNDEgdkU/288')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ceb7d618-d0ed-4190-b9a6-c316f42decb7",
+      "comment": "Cliquei em play with a friend e copiei o link",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "5920d0d1-b697-4d25-9717-450fd07b418c",
