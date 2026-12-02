@@ -255,6 +255,81 @@
       "targets": [],
       "value": ""
     }]
+  }, {
+    "id": "88ef6cda-dc40-45e2-a739-275f9a0eaefa",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "c1008573-5bea-4538-8c96-f1ffa4ed4bf5",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c3e224b7-6ae7-4b6e-b105-499278d6cf92",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "844x733",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9c7471bd-81f8-48de-a7a2-81d3e5fabc08",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ac25f88-106d-4179-9b9f-802ebb568cd8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "592a9375-ebcf-4401-ac0d-c00ba00f3fb0",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a069733c-9036-46c9-b75c-e8a26e878e42",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6174945f-a678-4dee-8284-3e937c79bdc1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-secondary:nth-child(2)",
+      "targets": [
+        ["css=.btn-secondary:nth-child(2)", "css:finder"],
+        ["xpath=//app-juicy-button[4]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b9ad1b5c-faef-4f35-9e59-9c11b91ffd59",
+      "comment": "Abri um jogo com um adverário aleatório",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "5920d0d1-b697-4d25-9717-450fd07b418c",
