@@ -2,7 +2,7 @@
   "id": "ee4e066e-eb7e-470c-943f-d578b72db49d",
   "version": "2.0",
   "name": "TestSuite_122637",
-  "url": "https://papergames.io",
+  "url": "https://papergames.io/en/battleship",
   "tests": [{
     "id": "62a944e1-6c77-454f-a0ad-62d19e0ba1f6",
     "name": "UserStoryTest1",
@@ -119,6 +119,71 @@
     }, {
       "id": "e2334b6d-c5b1-40e5-9535-44ccac4ebf8a",
       "comment": "Abri a página principal do jogo, introduzi o nickname e confirmei-o",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "4f88130d-224a-4059-be6b-69ea2df8db3f",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "0acd2b04-6f9a-4d8a-84a9-2e115f35c459",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ab63b669-44de-4e05-972d-cb74649dbed0",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "844x733",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ad08a28b-660b-42e9-8444-d1630e44feb6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9e0912f9-4a29-41af-b36a-d1ac8850880d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "197b7e5f-511d-478a-95cd-ec5f974462f6",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "94e69e48-d126-4f1a-b3ad-ea6cb7f6ab6e",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6fa46f92-9b06-47ea-8493-466903d972c6",
+      "comment": "Entrei numa partida com um robot",
       "command": "",
       "target": "",
       "targets": [],
