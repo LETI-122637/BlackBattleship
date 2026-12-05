@@ -23,9 +23,8 @@ public class UserStory10Page {
     /**
      * Cabecalho principal da pagina de historico de partidas.
      */
-    @FindBy(css = ".mb-0")
+    @FindBy(css = ".mb-0, h1")
     private WebElement historyHeading;
-
     /**
      * Construtor que inicializa o WebDriver, a espera explicita e os elementos via PageFactory.
      *
