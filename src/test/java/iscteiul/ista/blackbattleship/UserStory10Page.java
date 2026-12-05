@@ -54,17 +54,15 @@ public class UserStory10Page {
      *
      * @return texto visivel do cabecalho da pagina
      */
+    /**
+     * Aguarda pela transicao para a pagina de historico e obtem o texto do cabecalho visivel.
+     *
+     * @return texto visivel do cabecalho da pagina
+     */
     public String getHistoryHeadingText() {
         wait.until(ExpectedConditions.urlContains("match-history"));
-        wait.until(driver -> {
-            List<WebElement> elements = driver.findElements(By.cssSelector(".mb-0, h1"));
-            return elements.stream().anyMatch(el -> el.isDisplayed() && !el.getText().trim().isEmpty());
-        });
-        List<WebElement> elements = driver.findElements(By.cssSelector(".mb-0, h1"));
-        return elements.stream()
-                .filter(el -> el.isDisplayed() && !el.getText().trim().isEmpty())
-                .findFirst()
-                .map(el -> el.getText().trim())
-                .orElse("");
+        wait.until(ExpectedConditions.textToBePresentInElementLocated(
+                By.cssSelector(".mb-0, h1"), "Você não está autenticado"));
+        return historyHeading.getText().trim();
     }
 }
