@@ -1,0 +1,210 @@
+{
+  "id": "6be5eafe-edc4-42f8-a914-01763aedc262",
+  "version": "2.0",
+  "name": "TestSuite_129789",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "2e5f290a-d50e-4c39-8378-5afc9c1ddc28",
+    "name": "UserStoryTest5",
+    "commands": [{
+      "id": "14a11b44-adb2-4186-9310-ad5f1aabfc64",
+      "comment": "Aceder a pagina inicial do Papergames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1e210fd4-466a-4172-8495-ab6232700a7f",
+      "comment": "Definir tamanho da janela do navegador",
+      "command": "setWindowSize",
+      "target": "550x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ab7af7a1-8cf3-4d2f-8c7d-ceb1a407fca8",
+      "comment": "Selecionar o jogo Batalha Naval",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9c7fd08b-d470-495d-8849-22eae4827ec9",
+      "comment": "Fazer scroll ate a seccao das regras",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3763fbbc-9cf6-4ad1-b6c7-deeeecae3e2b",
+      "comment": "Verificar que o titulo Regras da Batalha Naval esta visivel",
+      "command": "assertText",
+      "target": "css=.cms-content > h2:nth-child(2)",
+      "targets": [],
+      "value": "Regras da Batalha Naval"
+    }]
+  }, {
+    "id": "da46571f-f29e-403b-8afa-39087d19d7c1",
+    "name": "UserStoryTest8",
+    "commands": [{
+      "id": "f3e9fe8a-82c9-4d37-b699-ce4ab3442221",
+      "comment": "Aceder a pagina inicial do Papergames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d2c59e4f-cc00-4095-88e0-e843ba495580",
+      "comment": "Definir tamanho da janela do navegador",
+      "command": "setWindowSize",
+      "target": "1523x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "19feed11-afef-4cf5-b555-0c8e1766907f",
+      "comment": "Selecionar o jogo Batalha Naval",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bfae2217-3c8d-400f-9189-5dae6536c245",
+      "comment": "Clicar no botao para criar torneio",
+      "command": "click",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "16ad1e9e-c665-4b4f-b6af-1c5b910cb077",
+      "comment": "Verificar que o titulo Criacao do torneio esta visivel",
+      "command": "assertText",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Criação do torneio')]", "xpath:innerText"]
+      ],
+      "value": "Criação do torneio"
+    }]
+  }, {
+    "id": "71b310de-24e0-4f04-932b-ffcee3052a10",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "bb15ca47-37c0-4a27-954d-b60a72f578d3",
+      "comment": "Aceder a pagina inicial do Papergames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5b384d54-4394-470e-9d4e-a56e2550e5d2",
+      "comment": "Definir tamanho da janela do navegador",
+      "command": "setWindowSize",
+      "target": "1523x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "59311b6e-43fa-46c8-abed-3e18e99581bc",
+      "comment": "Selecionar o Histórico",
+      "command": "click",
+      "target": "linkText=Histórico",
+      "targets": [
+        ["linkText=Histórico", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/match-history')]", "xpath:href"],
+        ["xpath=//li[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Histórico')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5289b16b-92af-464a-b734-b15029ebab25",
+      "comment": "Verificar que o titulo historico esta visivel",
+      "command": "assertText",
+      "target": "css=.mb-0",
+      "targets": [
+        ["css=.mb-0", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Histórico')]", "xpath:innerText"]
+      ],
+      "value": "Histórico"
+    }]
+  }, {
+    "id": "59716b76-a494-4b8a-a123-27e7f9902724",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "5025a47b-e39c-4ed2-8ac2-004399ef6cf1",
+      "comment": "Aceder a pagina inicial do Papergames",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "285cdad6-271d-484d-a91d-f34bc5fa975e",
+      "comment": "Definir tamanho da janela do navegador",
+      "command": "setWindowSize",
+      "target": "1523x693",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3816533d-dbc0-4707-af18-cfeeabbce577",
+      "comment": "Clicar na seccao Loja do menu",
+      "command": "click",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//ul[2]/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2ee8c864-9f82-40a5-a5ad-494ede982765",
+      "comment": "Selecionar a categoria Monstros na loja",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(2) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(2) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Monstros']", "xpath:img"],
+        ["xpath=//div[2]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5de5141e-3cee-4d97-9fec-fc6521af4319",
+      "comment": "Verificar que o titulo Monstros esta visivel",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Monstros')]", "xpath:innerText"]
+      ],
+      "value": "Monstros"
+    }]
+  }],
+ "suites": [{
+     "id": "a7c8c0e1-6a48-4692-8f94-83b41e1ba141",
+     "name": "Default Suite",
+     "persistSession": false,
+     "parallel": false,
+     "timeout": 300,
+     "tests": [
+       "2e5f290a-d50e-4c39-8378-5afc9c1ddc28",
+       "da46571f-f29e-403b-8afa-39087d19d7c1",
+       "71b310de-24e0-4f04-932b-ffcee3052a10",
+       "59716b76-a494-4b8a-a123-27e7f9902724"
+     ]
+   }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
