@@ -1,0 +1,274 @@
+{
+  "id": "4d61d44b-1078-4ed7-92e8-09449a5d6a38",
+  "version": "2.0",
+  "name": "TestSuite_129807",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "7d82faf4-179e-4849-b9cb-f2dbf20a0fae",
+    "name": "US12_EmojiShop",
+    "commands": [{
+      "id": "538a786d-af1c-415e-9a53-9a9365da7435",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d24038f6-eef1-46e3-a493-f532928fd99f",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "550x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "06dcb4ce-bbc0-4551-b764-22254ea56c77",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "26049007-03f3-49ef-adcf-27b854b15843",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f0c7e41a-08ea-4891-a0ca-d052b7ca57ec",
+      "comment": "",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(3) .w-75",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(3) .w-75", "css:finder"],
+        ["xpath=//img[@alt='Emojis']", "xpath:img"],
+        ["xpath=//div[3]/a/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "419f5d3e-19fb-426a-a1a7-3758cf24b012",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Emojis')]", "xpath:innerText"]
+      ],
+      "value": "Emojis"
+    }]
+  }, {
+    "id": "1b1da2eb-407c-4f6b-b10e-d4ac30f5ed8e",
+    "name": "US13_VirtualCoins",
+    "commands": [{
+      "id": "5f18f605-fb8b-4d47-905a-a50d30fcc902",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8a02a1cc-f126-4964-acfc-fff03bc221fd",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1895x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "38061f48-6d3b-4db6-b739-5e77b384a5c2",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Loja",
+      "targets": [
+        ["linkText=Loja", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/shop')]", "xpath:href"],
+        ["xpath=//li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Loja')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "8d7d73c8-7fe4-4766-a374-8a6f7a20e199",
+      "comment": "",
+      "command": "click",
+      "target": "css=.box-shadow-1:nth-child(1) h3",
+      "targets": [
+        ["css=.box-shadow-1:nth-child(1) h3", "css:finder"],
+        ["xpath=//h3", "xpath:position"],
+        ["xpath=//h3[contains(.,'Moedas')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9ac95a6-be78-414d-b982-584220dc671c",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Moedas')]", "xpath:innerText"]
+      ],
+      "value": "Moedas"
+    }, {
+      "id": "44653d67-6fe1-4519-be10-44f72b4f8ba8",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "b966c028-4b49-406d-9df5-31562c240e6f",
+    "name": "US14_GameNavigation",
+    "commands": [{
+      "id": "affdf0a6-6dd7-4989-9196-762e640750d0",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "61e265a5-50de-4d5c-9d50-842c07959539",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1895x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f821a4de-0c44-4dfb-b7e9-29705d38b198",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8c1fd681-fbb2-4ae3-92a7-a14fa5c2d36f",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Xadrez",
+      "targets": [
+        ["css=.cdk-focused > .hide-if-collapsed", "css:finder"],
+        ["xpath=//li[5]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Xadrez')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6163ee35-3bbd-4be5-b71b-3a1b0dc172bb",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.h3",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Jogo de xadrez online')]", "xpath:innerText"]
+      ],
+      "value": "Jogo de xadrez online"
+    }, {
+      "id": "6afbed76-fa8f-4777-9bc8-b8a8877d19b1",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Batalha Naval",
+      "targets": [
+        ["linkText=Batalha Naval", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/batalha-naval')]", "xpath:href"],
+        ["xpath=//ul[3]/li/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Batalha Naval')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "5d8d2db3-6bf8-4bee-9ae6-e8422e78596c",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.h3",
+      "targets": [
+        ["css=.h3", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Batalha Naval On-line')]", "xpath:innerText"]
+      ],
+      "value": "Batalha Naval On-line"
+    }]
+  }, {
+    "id": "a2071dd7-a106-4bcb-9a79-0bd9360eb458",
+    "name": "US7_AttackOpponent",
+    "commands": [{
+      "id": "5b051752-44b3-4b0d-af73-0da7763b62ef",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ac4d5111-7c6b-47be-9597-d7726000a396",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1895x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2d418a09-483d-4156-a7e9-c5f5be6d9339",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Batalha Naval']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "60cafbd6-b5ce-4be3-a1df-ab8572e33859",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dc5c2112-d336-41df-bd19-398739ab2ede",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ng-star-inserted:nth-child(1) > .null:nth-child(1) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(1) > .null:nth-child(1) > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "96161543-44a8-4539-9550-3a57eaa4dc8f",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=.attack-text",
+      "targets": [
+        ["css=.attack-text", "css:finder"],
+        ["xpath=//div[@id='battleships']/div[2]/div/div/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div", "xpath:position"]
+      ],
+      "value": "Ataque seu oponente!"
+    }]
+  }],
+  "suites": [{
+    "id": "d8319e3d-afa5-4446-9cd7-d912ba7efead",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
