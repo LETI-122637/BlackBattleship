@@ -1,11 +1,10 @@
-package iscteiul.ista.blackbattleship;
+package iscteiul.ista.blackbattleship.pages;
 
 import com.codeborne.selenide.SelenideElement;
 import org.openqa.selenium.support.FindBy;
 
 import java.time.Duration;
 
-import static com.codeborne.selenide.Selenide.*;
 import static com.codeborne.selenide.Condition.*;
 
 public class AttackOpponentSelenidePage {

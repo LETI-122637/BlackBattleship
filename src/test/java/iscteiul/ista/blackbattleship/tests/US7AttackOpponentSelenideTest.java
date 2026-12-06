@@ -1,6 +1,7 @@
-package iscteiul.ista.blackbattleship;
+package iscteiul.ista.blackbattleship.tests;
 
 import com.codeborne.selenide.Configuration;
+import iscteiul.ista.blackbattleship.pages.AttackOpponentSelenidePage;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;

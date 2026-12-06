@@ -1,5 +1,5 @@
 
-package iscteiul.ista.blackbattleship;
+package iscteiul.ista.blackbattleship.pages;
 
 import com.codeborne.selenide.SelenideElement;
 import org.openqa.selenium.By;
