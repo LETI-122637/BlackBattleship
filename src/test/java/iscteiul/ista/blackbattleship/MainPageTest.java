@@ -1,6 +1,8 @@
 package iscteiul.ista.blackbattleship;
 
-import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -8,63 +10,100 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
 
 import java.time.Duration;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
 public class MainPageTest {
+
     private WebDriver driver;
     private MainPage mainPage;
 
-    @BeforeEach
-    public void setUp() {
-        Logger.getLogger("org.openqa.selenium").setLevel(Level.SEVERE);
+    public void setUp(String browser) {
 
-        driver = new ChromeDriver();
+        Logger.getLogger("org.openqa.selenium")
+                .setLevel(Level.SEVERE);
+
+        if (browser.equals("chrome")) {
+            driver = new ChromeDriver();
+        } else {
+            driver = new FirefoxDriver();
+        }
+
         driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+        driver.manage().timeouts()
+                .implicitlyWait(Duration.ofSeconds(5));
+
         driver.get("https://www.jetbrains.com/");
-        
+
         mainPage = new MainPage(driver);
         mainPage.closePopUp();
     }
 
     @AfterEach
     public void tearDown() {
-      driver.quit();
+        if (driver != null) {
+            driver.quit();
+        }
     }
 
+    @ParameterizedTest
+    @ValueSource(strings = {"firefox", "chrome"})
+    public void search(String browser)
+            throws InterruptedException {
 
-    @Test
-    public void search() throws InterruptedException {
+        setUp(browser);
+
         Thread.sleep(3000);
+
         mainPage.searchButton.click();
-        //Thread.sleep(1000);
-        WebElement searchField = driver.findElement(By.cssSelector("[data-test-id='search-input']"));
+
+        WebElement searchField = driver.findElement(
+                By.cssSelector("[data-test-id='search-input']"));
+
         searchField.sendKeys("Selenium");
 
-        WebElement submitButton = driver.findElement(By.cssSelector("button[data-test='full-search-button']"));
+        WebElement submitButton = driver.findElement(
+                By.cssSelector("button[data-test='full-search-button']"));
+
         submitButton.click();
-        //Thread.sleep(1000);
-        WebElement searchPageField = driver.findElement(By.cssSelector("input[data-test-id='search-input']"));
-        assertEquals("Selenium", searchPageField.getAttribute("value"));
+
+        WebElement searchPageField = driver.findElement(
+                By.cssSelector("input[data-test-id='search-input']"));
+
+        assertEquals("Selenium",
+                searchPageField.getAttribute("value"));
     }
 
-    @Test
-    public void toolsMenu() {
+    @ParameterizedTest
+    @ValueSource(strings = {"firefox", "chrome"})
+    public void toolsMenu(String browser) {
+
+        setUp(browser);
+
         mainPage.toolsMenu.click();
 
-        WebElement menuPopup = driver.findElement(By.cssSelector("div[data-test='main-submenu']"));
+        WebElement menuPopup = driver.findElement(
+                By.cssSelector("div[data-test='main-submenu']"));
+
         assertTrue(menuPopup.isDisplayed());
     }
 
-    @Test
-    public void navigationToAllTools() {
+    @ParameterizedTest
+    @ValueSource(strings = {"firefox", "chrome"})
+    public void navigationToAllTools(String browser) {
+
+        setUp(browser);
+
         mainPage.seeDeveloperToolsButton.click();
         mainPage.findYourToolsButton.click();
 
         assertTrue(driver.getCurrentUrl().contains("/products/"));
-        assertEquals("All Developer Tools and Products by JetBrains", driver.getTitle());
+
+        assertEquals(
+                "All Developer Tools and Products by JetBrains",
+                driver.getTitle());
     }
 }

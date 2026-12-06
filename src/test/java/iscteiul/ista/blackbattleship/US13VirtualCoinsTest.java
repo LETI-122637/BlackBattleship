@@ -1,26 +1,29 @@
-
 package iscteiul.ista.blackbattleship;
 
-import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
+
 import static org.junit.jupiter.api.Assertions.*;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
-import org.openqa.selenium.support.ui.WebDriverWait;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.TimeoutException;
-
-import java.time.Duration;
+import org.openqa.selenium.chrome.ChromeDriver;
 
 public class US13VirtualCoinsTest {
 
     private WebDriver driver;
+    private VirtualCoinsPage virtualCoinsPage;
 
-    @BeforeEach
-    public void setUp() {
-        driver = new FirefoxDriver();
+    public void setUp(String browser) {
+        if (browser.equals("chrome")) {
+            driver = new ChromeDriver();
+        } else {
+            driver = new FirefoxDriver();
+        }
+
         driver.manage().window().maximize();
+        virtualCoinsPage = new VirtualCoinsPage(driver);
     }
 
     @AfterEach
@@ -30,37 +33,18 @@ public class US13VirtualCoinsTest {
         }
     }
 
-    @Test
-    public void testVirtualCoins() {
+    @ParameterizedTest
+    @ValueSource(strings = {"firefox", "chrome"})
+    public void testVirtualCoins(String browser) {
 
-        driver.get("https://papergames.io/pt-br/");
+        setUp(browser);
 
-        try {
-            WebDriverWait consentWait = new WebDriverWait(
-                    driver, Duration.ofSeconds(5));
+        virtualCoinsPage.open();
+        virtualCoinsPage.acceptConsent();
+        virtualCoinsPage.openShop();
+        virtualCoinsPage.openVirtualCoins();
 
-            consentWait.until(ExpectedConditions.elementToBeClickable(
-                            By.xpath("//button[normalize-space()='Consent']")))
-                    .click();
-
-        } catch (TimeoutException e) {
-            // Consentimento não apresentado
-        }
-
-        WebDriverWait wait = new WebDriverWait(
-                driver, Duration.ofSeconds(15));
-
-        wait.until(ExpectedConditions.elementToBeClickable(
-                By.linkText("Loja"))).click();
-
-        wait.until(ExpectedConditions.elementToBeClickable(
-                        By.cssSelector(".box-shadow-1:nth-child(1) h3")))
-                .click();
-
-        assertEquals("Moedas", wait.until(
-                        ExpectedConditions.visibilityOfElementLocated(
-                                By.cssSelector(".xng-breadcrumb-trail")))
-                .getText());
+        assertEquals("Moedas",
+                virtualCoinsPage.getBreadcrumbText());
     }
 }
-

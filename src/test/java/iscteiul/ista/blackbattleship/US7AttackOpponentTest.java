@@ -1,25 +1,29 @@
 package iscteiul.ista.blackbattleship;
 
-import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
+
 import static org.junit.jupiter.api.Assertions.*;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
-import org.openqa.selenium.support.ui.WebDriverWait;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.TimeoutException;
-
-import java.time.Duration;
+import org.openqa.selenium.chrome.ChromeDriver;
 
 public class US7AttackOpponentTest {
 
     private WebDriver driver;
+    private AttackOpponentPage attackOpponentPage;
 
-    @BeforeEach
-    public void setUp() {
-        driver = new FirefoxDriver();
+    public void setUp(String browser) {
+        if (browser.equals("chrome")) {
+            driver = new ChromeDriver();
+        } else {
+            driver = new FirefoxDriver();
+        }
+
         driver.manage().window().maximize();
+        attackOpponentPage = new AttackOpponentPage(driver);
     }
 
     @AfterEach
@@ -29,65 +33,21 @@ public class US7AttackOpponentTest {
         }
     }
 
-    @Test
-    public void testAttackOpponent() {
+    @ParameterizedTest
+    @ValueSource(strings = {"firefox", "chrome"})
+    public void testAttackOpponent(String browser) {
 
-        driver.get("https://papergames.io/pt-br/");
+        setUp(browser);
 
-        try {
-            WebDriverWait consentWait = new WebDriverWait(
-                    driver, Duration.ofSeconds(5));
-
-            consentWait.until(ExpectedConditions.elementToBeClickable(
-                            By.xpath("//button[normalize-space()='Consent']")))
-                    .click();
-
-        } catch (TimeoutException e) {
-            // Consentimento não apresentado
-        }
-
-        WebDriverWait wait = new WebDriverWait(
-                driver, Duration.ofSeconds(20));
-
-        wait.until(ExpectedConditions.elementToBeClickable(
-                        By.cssSelector(".game-item:nth-child(1) .img-fluid")))
-                .click();
-
-        wait.until(ExpectedConditions.elementToBeClickable(
-                        By.cssSelector(".w-100:nth-child(2) > .btn .flex-grow-1")))
-                .click();
-
-        try {
-            WebDriverWait nicknameWait = new WebDriverWait(
-                    driver, Duration.ofSeconds(5));
-
-            nicknameWait.until(ExpectedConditions.visibilityOfElementLocated(
-                            By.cssSelector(".input-xl")))
-                    .sendKeys("Test129807");
-
-            nicknameWait.until(ExpectedConditions.elementToBeClickable(
-                            By.cssSelector(".p-3 > .btn")))
-                    .click();
-
-        } catch (TimeoutException e) {
-            // Nickname já definido
-        }
-
-        wait.until(ExpectedConditions.textToBe(
-                By.cssSelector(".attack-text"),
-                "Ataque seu oponente!"));
-
-        By target = By.cssSelector(
-                ".ng-star-inserted:nth-child(1) > .null:nth-child(1) > .intersection");
-
-        wait.until(ExpectedConditions.elementToBeClickable(target))
-                .click();
-
-        wait.until(ExpectedConditions.textToBe(
-                By.cssSelector(".attack-text"),
-                "Ataque seu oponente!"));
+        attackOpponentPage.open();
+        attackOpponentPage.acceptConsent();
+        attackOpponentPage.openBattleship();
+        attackOpponentPage.playAgainstRobot();
+        attackOpponentPage.enterNickname("Test129807");
+        attackOpponentPage.waitForAttack();
+        attackOpponentPage.attackOpponent();
 
         assertEquals("Ataque seu oponente!",
-                driver.findElement(By.cssSelector(".attack-text")).getText());
+                attackOpponentPage.getAttackText());
     }
 }
