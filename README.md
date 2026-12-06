@@ -25,3 +25,6 @@
 14. **US14 - Navegar entre Jogos da Plataforma:** Como utilizador, quero poder alternar facilmente entre a Batalha Naval e outros jogos de tabuleiro disponíveis no menu (como Xadrez, Damas ou Sudoku), para explorar toda a oferta do site.
 15. **US15 - Enviar Mensagens no Chat da Partida:** Como jogador, quero poder enviar mensagens de texto no chat durante uma partida, para comunicar com o meu adversário (enviar "Boa sorte", "Bom jogo", etc.).
 16. **US16 - Terminar Sessão (Logout):** Como jogador registado, quero poder clicar no botão de terminar sessão, para garantir que a minha conta fica segura se eu estiver num computador partilhado.
+
+
+[**Vídeo de Demonstração**](https://youtu.be/KYSl0NaMZqk)
