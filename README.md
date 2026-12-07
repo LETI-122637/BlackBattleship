@@ -23,3 +23,8 @@
 12. **US12 - Adquirir e Utilizar Emojis:** Como jogador, quero aceder à loja de emojis (`/shop/emojis`), para desbloquear reações e comunicar com os adversários durante as partidas.
 13. **US13 - Gerir Moedas Virtuais:** Como utilizador, quero consultar a página de moedas virtuais (`/shop/virtual-coins`), para verificar ou adquirir saldo para gastar nas lojas da plataforma.
 14. **US14 - Navegar entre Jogos da Plataforma:** Como utilizador, quero poder alternar facilmente entre a Batalha Naval e outros jogos de tabuleiro disponíveis no menu (como Xadrez, Damas ou Sudoku), para explorar toda a oferta do site.
+15. **US15 - Enviar Mensagens no Chat da Partida:** Como jogador, quero poder enviar mensagens de texto no chat durante uma partida, para comunicar com o meu adversário (enviar "Boa sorte", "Bom jogo", etc.).
+16. **US16 - Terminar Sessão (Logout):** Como jogador registado, quero poder clicar no botão de terminar sessão, para garantir que a minha conta fica segura se eu estiver num computador partilhado.
+
+
+[**Vídeo de Demonstração**](https://youtu.be/KYSl0NaMZqk)
